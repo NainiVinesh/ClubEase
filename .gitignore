@@ -1,0 +1,24 @@
+# ---- .NET ----
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+.vs/
+backend/src/ClubEase.API/wwwroot/uploads/
+
+# ---- Node / Next.js ----
+node_modules/
+.next/
+out/
+next-env.d.ts
+.vercel
+
+# ---- Env & secrets ----
+.env
+.env.local
+.env.*.local
+
+# ---- Logs / OS ----
+*.log
+.DS_Store
+Thumbs.db
